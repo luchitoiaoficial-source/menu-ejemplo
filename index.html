@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Menú</title><link rel="icon" href="data:,"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Inter+Tight:wght@500;600;700&display=swap"><link rel="stylesheet" href="estilo.css"></head>
+<body>
+<header><img id="portada" alt="" hidden><div class="ancho"><div class="marca"><img id="logo" alt="" width="72" height="72" hidden><div><h1 id="nombre"></h1><p id="lema"></p></div><p id="mesa" hidden></p></div></div></header>
+<div class="ancho datos"><p id="datos"></p><a id="mapa" hidden target="_blank" rel="noopener">Cómo llegar</a></div>
+<nav aria-label="Secciones del menú"><div class="ancho" id="secciones"></div></nav>
+<main class="ancho"><p id="ejemplo" hidden>Menú de muestra: restaurante, platos y precios inventados.</p><div id="menu"></div><p id="creditos"></p></main>
+<div id="barra" hidden><button id="verPedido"></button></div>
+<dialog id="plato" aria-labelledby="gNombre"><button id="gCerrar" aria-label="Cerrar">×</button><img id="gFoto" alt=""><div class="g"><p class="precio" id="gPrecio"></p><h2 id="gNombre"></h2><p id="gDesc"></p><div class="cant" id="gCant"></div></div></dialog>
+<dialog id="pedido" aria-labelledby="tPedido"><div class="cab"><h2 id="tPedido">Tu pedido</h2><button class="texto" id="cerrar">Seguir viendo</button></div>
+  <ul id="lineas"></ul><p class="total">Total <strong id="total"></strong></p>
+  <form id="datosPedido"><label id="lNombre">Tu nombre <input id="cliente" maxlength="60" autocomplete="name"></label>
+    <fieldset id="entrega"><legend>¿Cómo lo recibes?</legend><label><input type="radio" name="modo" value="Retiro en el local" checked> Retiro en el local</label><label><input type="radio" name="modo" value="A domicilio"> A domicilio</label></fieldset>
+    <label id="lDir" hidden>Dirección <input id="dir" maxlength="150" autocomplete="street-address"></label>
+    <label>Nota <input id="nota" maxlength="200" placeholder="Sin cebolla, jugo de mora…"></label>
+    <p id="ayuda"></p><p id="error" role="alert"></p><button id="enviar">Enviar por WhatsApp</button></form></dialog>
+<script src="menu.js"></script><script src="app.js"></script></body></html>
